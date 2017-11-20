@@ -1,0 +1,5 @@
+# Welcome to the ppat-dave-arduino wiki! #
+
+This wiki is part of the documentation for [MIT PPAT 2017](http://ppat.mit.edu/fall2017/index.html)'s Team Dave project. Overall, the project is an iPad app which can be used by people with low dexterity to control a TV. This wiki covers everything on the TV control side. Please see [team_dave_v2.0 repository](https://github.com/maggiewu19/team_dave_v2.0) for information on the iPad app side of the project.
+
+The TV control side works by having a [ESP8266 NodeMCU](https://www.amazon.com/HiLetgo-Internet-Development-Wireless-Micropython/dp/B010O1G1ES/ref=sr_1_4?ie=UTF8&qid=1511198296&sr=8-4&keywords=esp8266+nodemcu) blink an IR LED in signals which are the same as those which come from the original TV remote. The ESP8266 runs a web server with REST endpoints corresponding to each function that is necessary for the iPad app. These are power, volume up/down, setting the volume to a specific level, and setting a specific channel. 
