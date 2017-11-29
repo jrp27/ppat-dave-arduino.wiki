@@ -69,6 +69,7 @@ const char* ssid = "MIT";
 const char* password = "";
 ```
 and update the ssid and password to match the ssid and password for your network.
+
 3. Build the [Sending Circuit from the Circuit Diagrams](https://github.com/jrp27/ppat-dave-arduino/wiki/Circuit-Diagrams). 
 4. Load the `tv_server` Arduino file to the ESP8266 by plugging in the ESP8266 to the computer using a micro usb to usb cable, and from the Arduino IDE with the file open clicking on the "Upload" button. (This is the circle with an arrow pointing to the right). If you get an error that the COM/Serial Port was not found, change to a different port from step 2v in the first general set up.
 5. Open the Serial Monitor. The code should print out what IP address the ESP8266 is using. Make a note of this.
