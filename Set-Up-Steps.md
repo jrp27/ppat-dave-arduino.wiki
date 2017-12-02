@@ -12,7 +12,8 @@ For any use case, start here.
     ![](http://www.whatimade.today/content/images/2015/11/ArduinoESP5.jpg)
    5. Choose the ESP8266 port (this is likely your only COM port. If you have multiple, you can just try each one and see if it works when running the code).
     ![](http://www.whatimade.today/content/images/2015/11/ArduinoESP4.jpg)
-3. Install the [SendIR library](https://github.com/jrp27/SendIR) by following the set up instructions in the README.
+3. Install the [SendIR library](https://github.com/jrp27/SendIR) by following the set up instructions in its README.
+4. Install the [aREST library](https://github.com/marcoschwartz/aREST) by following the set up instructions in its README.
 
 ## New TV ## 
 If you would like to get it to work with a new TV, continue with these steps.
