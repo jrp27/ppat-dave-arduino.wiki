@@ -63,16 +63,26 @@ You will likely want something similar for your new functionality.
 ## General Steps Continued ## 
 If you would like to get it to work with the same Samsung TV used in the original project or you are using a new TV and have followed the New TV steps, continue here.
 1. Open the `tv_server` code in the Arduino IDE.
-2. Find the code which looks like
+2. Find the code which contains the user editable parameters, as shown below
+
 ```
+/////////////////// START OF USER EDITABLE PARAMETERS ////////////////////////
+
 // WiFi params
 const char* ssid = "MIT";
 const char* password = "";
+
+// Volume params
+const int max_vol = 20;                           
+
+/////////////////// END OF USER EDITABLE PARAMETERS ////////////////////////
 ```
 and update the ssid and password to match the ssid and password for your network.
 
 3. Build the [Sending Circuit from the Circuit Diagrams](https://github.com/jrp27/ppat-dave-arduino/wiki/Circuit-Diagrams). 
 4. Load the `tv_server` Arduino file to the ESP8266 by plugging in the ESP8266 to the computer using a micro usb to usb cable, and from the Arduino IDE with the file open clicking on the "Upload" button. (This is the circle with an arrow pointing to the right). If you get an error that the COM/Serial Port was not found, change to a different port from step 2v in the first general set up.
-5. Open the Serial Monitor. The code should print out what IP address the ESP8266 is using. Make a note of this.
+5. There are two ways to obtain the IP Address:
+  * **Serial Monitor** Open the Serial Monitor. The code should print out what IP address the ESP8266 is using. Make a note of this. 
+  * **Email** If an email address is saved to the ESP8266, an email will be sent at start up with any changes to the IP address. The email address can be set by making the following REST call: `POST /email?params=(email here)`
 6. The code should now work! Plug in the ESP8266 to a wall adapter via the Micro USB to USB cable and set it up in range of your TV. If you are using the [iPad half of the project](https://github.com/maggiewu19/team_dave_v2.0), set up the app with the IP address you noted from the previous step. Set the email address to be your email address. You will now get emails whenever the Arduino resets in case the IP changes.
 7. Test it out by sending some commands from the iPad.
