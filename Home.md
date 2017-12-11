@@ -3,3 +3,15 @@
 This wiki is part of the documentation for [MIT PPAT 2017](http://ppat.mit.edu/fall2017/index.html)'s Team Dave project. Overall, the project is an iPad app which can be used by people with low dexterity to control a TV. This wiki covers everything on the TV control side. Please see [team_dave_v2.0 repository](https://github.com/maggiewu19/team_dave_v2.0) for information on the iPad app side of the project.
 
 The TV control side works by having a [ESP8266 NodeMCU](https://www.amazon.com/HiLetgo-Internet-Development-Wireless-Micropython/dp/B010O1G1ES/ref=sr_1_4?ie=UTF8&qid=1511198296&sr=8-4&keywords=esp8266+nodemcu) blink an IR LED in signals which are the same as those which come from the original TV remote. The ESP8266 runs a web server with REST endpoints corresponding to each function that is necessary for the iPad app. These are power, volume up/down, setting the volume to a specific level, and setting a specific channel. 
+
+Side view of prototype:
+
+![Side view of prototype](https://lh3.googleusercontent.com/m6nt1dAA-6vWUnMdwmzu3vpr4QYgTCrSwp50vMajEbcNvx4d1iav-kbIoCT1Psjh4n2kzUn1qSSVtXsWdud55EJa3s8PNB83fEjXH1nb1RN_fcSx1g7HUs_ZZsO3RkOf9j-N75mDZC1ea43E11Tkk9tKqQlMmn9nevvUD-G2IefLvdyV4bLd_WSPGTQ0aTr5aEdrKYrL9Xu-s9ashm26Sfqblf051kz0Z9nh9QVngZNcX_ugD3JD3CI6VvX9lqjU39Ywsq7w1w4z6OyONFlKpzWMh4OrTEFW5fk2P7BfePPUUk32a7z82ZLyH0Ql51fmvXWJVtsPmCpjR_hKIHzcyDYzEyDDhmyvyRndytJ3S5veenB-5lHnURooBG2ux06oa8gZ5xd5yFEtalkXw2jtnfqN3Vh5KMwYL6RcKaZqe5pJkdrZuJgj0-DKtK_dqHZ6hNLucnjqMf7yf_pnVXe99EegC07srxN49t1rJLCc-4wx0dt441w0vznWuxE4KWvrTsAatKOMp3FthIWCn4iWwsB77fBRx8a4EVgCGfcrw8btM72e39O1815YakFMwiEl74mDl9N00VusYaio6Hfism7U4ffPQRkEbq-q-nPS_zY=w689-h918-no)
+
+Top down view of prototype:
+
+![Top down view](https://lh3.googleusercontent.com/DOwQP_kwmLGZup6CHytRVHFiEHjOZ2Ao6ey8vqYTgSVT7GouDiVpij6ytiDmqHp3B1R6tJ0w6ke_AWYyBo4oKPNFC6ASHrE4vGjKKJq3Vfy54BqO5xxoSXT22JS-vwqNjN5NpGT-eRrCTXAkm7bWpWbUekLnQO0Eya1g-sHbipEr2OOigV8DC38uYgytE8Fp3hKZ_etE1yz7z1TXOTamKXodFWyQ45yFaB3sYmjCBOjuPzbQGXUHETbphOsVVbDqbqxK9Td8hUgtS3byjPjPSw8ZFnpFAEaQmYGx7k9Q8IHfiiktEcCmaWysa8QXv8qRFzcxaLuQgPBcZkbhvcuGMIYudpgz2gl3f1QsVhq0H6NAoinVmbGU7GEw5OR_FVVS_7T0UlRQpAZdKg8WjZKYmpJn8UdsmBSEAJ1xynrK0-zhXFIyTsLAoqVe2vF-w7pyF5NMMJh93SDSPbcDjQgQLOWF44f2bo_bLYEicpf-VOSSRNbmXReURC9ut9gJgiy3y4bXrlaOWyZjwYxJBZOKPKl51gQnttswDJIJXkJgix05RJc0duGv1RMiP29ILjlN62eH_EkPlDcqlZn9Cqui8A2E3b7msPTcWDEf4kHFAj4=w689-h918-no)
+
+Open faced view of microcontroller and wiring inside housing:
+
+![Open face view](https://lh3.googleusercontent.com/FUpsEYaWGjDPK_E69ZfNKgAzwkLcncJgCeHFxq5lqe5pBB5PjD-uHBlfoVQfYwOmzx3eXKjhLkH6hTNl9Vyv3u6eu5ykh5uMNWeLgKpHe03dQxEyfvc8Eus5c7KkNqqm9OaxYfX1uocu02if6evS96bQps9ED9RV_fgt1wXD_icbEeyFpZtEICdnNBHl28Ma8L2RQTz7OfWyNugFxFxBueTlDbYlUDv9eihzTUxhi6MfGDgJqbVzLBLi-vKS4PYCct5DBUKyV4MhK7JEFqE4bDDdmKyE43A3t-0HwXEkKR5WcOLJhsdtyUWBTa88MyF4uNFjAJZACaNTHMceEYVI1ByksNRUMbREM6vjmN2UpJdtu_jOETxDNpqpfszJt-X5UMDMPlEI6c60bpFF83vTtgmwFwSpkUzkIFL7xiLY_SDDHzeip1lNCA1ZgzExIe8GQVR5dht76KdIzhA1UB01W5iRyXFIw7a68scWNnLiuT-zSNQgtvG7ZtT20eTprmQPwfGheNFcOLk8i_bBlcInWBlXYtC0_9qX_ygAgOc-lz0RaKLuJsFEWpWJFHqqi_ujiX1PfC4ztqpIoldr0CTzuKTgJT6ZfWNLU6XVtH2tmQo=w689-h918-no)
